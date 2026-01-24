@@ -1,0 +1,473 @@
+<sdf version='1.9'>
+  <model name='skyrover'>
+    <link name='base_link'>
+      <inertial>
+        <pose>4.21304555804615e-07 -7.38535955051176e-08 -0.0117630398139419 0 0 0</pose>
+        <mass>3.5487752119880702</mass>
+        <inertia>
+          <ixx>0.019320151963815702</ixx>
+          <ixy>-1.1689566728917301e-05</ixy>
+          <ixz>-5.15994799049111e-08</ixz>
+          <iyy>0.0092794091920194808</iyy>
+          <iyz>-1.1753792624574901e-09</iyz>
+          <izz>0.018589937877617101</izz>
+        </inertia>
+      </inertial>
+      <collision name='base_link_collision'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://skyrover/meshes/base_link.STL</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name='base_link_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://skyrover/meshes/base_link.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.941176 0.941176 0.941176 1</diffuse>
+          <ambient>0.941176 0.941176 0.941176 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='motor_1_joint' type='revolute'>
+      <pose relative_to='base_link'>0.18018 -0.059095 0.1415 -1.5708 -0.8889700000000003 -3.1385</pose>
+      <parent>base_link</parent>
+      <child>motor_1_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-10000000000000000</lower>
+          <upper>10000000000000000</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='motor_1_link'>
+      <pose relative_to='motor_1_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>4.20601468299319e-06 1.75399636706541e-06 0.00935005220501053 0 0 0</pose>
+        <mass>0.014895671711494401</mass>
+        <inertia>
+          <ixx>2.5153421572068e-05</ixx>
+          <ixy>1.37142018530758e-09</ixy>
+          <ixz>2.3299547002745801e-10</ixz>
+          <iyy>2.51483360974542e-05</iyy>
+          <iyz>3.97524764919835e-10</iyz>
+          <izz>5.00338734621883e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name='motor_1_link_collision'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://skyrover/meshes/motor_1_link.STL</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name='motor_1_link_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://skyrover/meshes/motor_1_link.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='motor_2_joint' type='revolute'>
+      <pose relative_to='base_link'>-0.18018 -0.059988 -0.1415 -1.5708 -0.8877000000000003 3.1385</pose>
+      <parent>base_link</parent>
+      <child>motor_2_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-10000000000000000</lower>
+          <upper>10000000000000000</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='motor_2_link'>
+      <pose relative_to='motor_2_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>5.01931554744992e-06 1.27620254902761e-06 0.00845750443814147 0 0 0</pose>
+        <mass>0.0148958539503697</mass>
+        <inertia>
+          <ixx>2.51536615580827e-05</ixx>
+          <ixy>1.7941407422231899e-09</ixy>
+          <ixz>2.4680891210843799e-10</ixz>
+          <iyy>2.5149116781447799e-05</iyy>
+          <iyz>3.9077846094772201e-10</iyz>
+          <izz>5.0034892967833299e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name='motor_2_link_collision'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://skyrover/meshes/motor_2_link.STL</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name='motor_2_link_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://skyrover/meshes/motor_2_link.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='motor_3_joint' type='revolute'>
+      <pose relative_to='base_link'>-0.18018 -0.059988 0.1415 -1.570799999999999 -1.374000000000001 3.138499999999999</pose>
+      <parent>base_link</parent>
+      <child>motor_3_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-10000000000000000</lower>
+          <upper>10000000000000000</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='motor_3_link'>
+      <pose relative_to='motor_3_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-2.37577789635735e-07 3.35295483511189e-06 0.008457589570419279 0 0 0</pose>
+        <mass>0.0148979943386865</mass>
+        <inertia>
+          <ixx>2.5151591019814202e-05</ixx>
+          <ixy>-1.61721819335708e-09</ixy>
+          <ixz>-4.4879185392294699e-10</ixz>
+          <iyy>2.5150241323723799e-05</iyy>
+          <iyz>6.6440763527082499e-12</iyz>
+          <izz>5.0033888624907003e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name='motor_3_link_collision'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://skyrover/meshes/motor_3_link.STL</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name='motor_3_link_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://skyrover/meshes/motor_3_link.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='motor_4_joint' type='revolute'>
+      <pose relative_to='base_link'>0.18018 -0.059125 -0.1415 -1.5708 -1.0289 -3.1385</pose>
+      <parent>base_link</parent>
+      <child>motor_4_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-10000000000000000</lower>
+          <upper>10000000000000000</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='motor_4_link'>
+      <pose relative_to='motor_4_joint'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>3.06610278316688e-06 5.95784726380166e-06 0.0093205212834111 0 0 0</pose>
+        <mass>0.014895110994240599</mass>
+        <inertia>
+          <ixx>2.51593417614616e-05</ixx>
+          <ixy>2.65772379275244e-10</ixy>
+          <ixz>8.15973214693994e-11</ixz>
+          <iyy>2.5147702965814101e-05</iyy>
+          <iyz>3.7973310390202901e-10</iyz>
+          <izz>5.0039107005159202e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name='motor_4_link_collision'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://skyrover/meshes/motor_4_link.STL</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name='motor_4_link_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://skyrover/meshes/motor_4_link.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>1 0 0 1</diffuse>
+          <ambient>1 0 0 1</ambient>
+        </material>
+      </visual>
+    </link>
+
+    <!-- now some plugins -->
+
+    <plugin filename="ignition-gazebo-multicopter-motor-model-system"  name="ignition::gazebo::systems::MulticopterMotorModel">
+        <robotNamespace>skyrover</robotNamespace>
+        <jointName>motor_3_joint</jointName>
+        <linkName>motor_3_link</linkName>
+        <turningDirection>ccw</turningDirection>
+        <timeConstantUp>0.0182
+        </timeConstantUp>
+        <timeConstantDown>0.0182
+        </timeConstantDown>
+        <maxRotVelocity>1000.0
+        </maxRotVelocity>
+        <motorConstant>1.269e-05
+        </motorConstant>
+        <momentConstant>0.016754
+        </momentConstant>
+        <commandSubTopic>command/motor_speed</commandSubTopic>
+        <motorNumber>0
+        </motorNumber>
+        <rotorDragCoefficient>2.0673e-04
+        </rotorDragCoefficient>
+        <rotorDragCoefficient>0
+        </rotorDragCoefficient>
+        <rollingMomentCoefficient>0
+        </rollingMomentCoefficient>
+        <motorSpeedPubTopic>motor_speed/1</motorSpeedPubTopic>
+        <rotorVelocitySlowdownSim>2
+        </rotorVelocitySlowdownSim>
+        <motorType>velocity</motorType>
+    </plugin>
+    <plugin filename="ignition-gazebo-multicopter-motor-model-system"
+        name="ignition::gazebo::systems::MulticopterMotorModel">
+        <robotNamespace>skyrover</robotNamespace>
+        <jointName>motor_4_joint</jointName>
+        <linkName>motor_4_link</linkName>
+        <turningDirection>ccw</turningDirection>
+        <timeConstantUp>0.0182
+        </timeConstantUp>
+        <timeConstantDown>0.0182
+        </timeConstantDown>
+        <maxRotVelocity>1000.0
+        </maxRotVelocity>
+        <motorConstant>1.269e-05
+        </motorConstant>
+        <momentConstant>0.016754
+        </momentConstant>
+        <commandSubTopic>command/motor_speed</commandSubTopic>
+        <motorNumber>1
+        </motorNumber>
+        <rotorDragCoefficient>2.0673e-04
+        </rotorDragCoefficient>
+        <rotorDragCoefficient>0
+        </rotorDragCoefficient>
+        <rollingMomentCoefficient>0
+        </rollingMomentCoefficient>
+        <motorSpeedPubTopic>motor_speed/2</motorSpeedPubTopic>
+        <rotorVelocitySlowdownSim>2
+        </rotorVelocitySlowdownSim>
+        <motorType>velocity</motorType>
+    </plugin>
+    <plugin filename="ignition-gazebo-multicopter-motor-model-system"
+        name="ignition::gazebo::systems::MulticopterMotorModel">
+        <robotNamespace>skyrover</robotNamespace>
+        <jointName>motor_1_joint</jointName>
+        <linkName>motor_1_link</linkName>
+        <turningDirection>cw</turningDirection>
+        <timeConstantUp>0.0182
+        </timeConstantUp>
+        <timeConstantDown>0.0182
+        </timeConstantDown>
+        <maxRotVelocity>1000.0
+        </maxRotVelocity>
+        <motorConstant>1.269e-05
+        </motorConstant>
+        <momentConstant>0.016754
+        </momentConstant>
+        <commandSubTopic>command/motor_speed</commandSubTopic>
+        <motorNumber>2
+        </motorNumber>
+        <rotorDragCoefficient>2.0673e-04
+        </rotorDragCoefficient>
+        <rotorDragCoefficient>0
+        </rotorDragCoefficient>
+        <rollingMomentCoefficient>0
+        </rollingMomentCoefficient>
+        <motorSpeedPubTopic>motor_speed/3</motorSpeedPubTopic>
+        <rotorVelocitySlowdownSim>2
+        </rotorVelocitySlowdownSim>
+        <motorType>velocity</motorType>
+    </plugin>
+    <plugin filename="ignition-gazebo-multicopter-motor-model-system"
+        name="ignition::gazebo::systems::MulticopterMotorModel">
+        <robotNamespace>skyrover</robotNamespace>
+        <jointName>motor_2_joint</jointName>
+        <linkName>motor_2_link</linkName>
+        <turningDirection>cw</turningDirection>
+        <timeConstantUp>0.0182
+        </timeConstantUp>
+        <timeConstantDown>0.0182
+        </timeConstantDown>
+        <maxRotVelocity>1000.0
+        </maxRotVelocity>
+        <motorConstant>1.269e-05
+        </motorConstant>
+        <momentConstant>0.016754
+        </momentConstant>
+        <commandSubTopic>command/motor_speed</commandSubTopic>
+        <motorNumber>3
+        </motorNumber>
+        <rotorDragCoefficient>2.0673e-04
+        </rotorDragCoefficient>
+        <rotorDragCoefficient>0
+        </rotorDragCoefficient>
+        <rollingMomentCoefficient>0
+        </rollingMomentCoefficient>
+        <motorSpeedPubTopic>motor_speed/4</motorSpeedPubTopic>
+        <rotorVelocitySlowdownSim>2
+        </rotorVelocitySlowdownSim>
+        <motorType>velocity</motorType>
+    </plugin>
+
+    
+    <plugin   filename="ignition-gazebo-multicopter-control-system"   name="ignition::gazebo::systems::MulticopterVelocityControl">
+        <robotNamespace>skyrover</robotNamespace>
+        <commandSubTopic>cmd_vel</commandSubTopic>
+        <enableSubTopic>enable</enableSubTopic>
+        <comLinkName>base_link</comLinkName>
+        <velocityGain>6 6 10
+        </velocityGain>
+        <attitudeGain>4 4 2
+        </attitudeGain>
+        <angularRateGain>0.7 0.7 0.7
+        </angularRateGain>
+        <maximumLinearAcceleration>1 1 2
+        </maximumLinearAcceleration>
+        <maximumLinearVelocity>5 5 5
+        </maximumLinearVelocity>
+        <maximumAngularVelocity>3 3 3
+        </maximumAngularVelocity>
+        <linearVelocityNoiseMean>0 0 0
+        </linearVelocityNoiseMean>
+        <!-- linearVelocityNoiseStdDev based on error values reported in the paper Shen et. al., -->
+        <!-- Vision-Based State Estimation and Trajectory Control Towards High-Speed Flight with a Quadrotor -->
+        <!-- http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.490.7958&rep=rep1&type=pdf -->
+        <linearVelocityNoiseStdDev>0.1105 0.1261 0.0947
+        </linearVelocityNoiseStdDev>
+        <angularVelocityNoiseMean>0 0 0
+        </angularVelocityNoiseMean>
+        <!-- angularVelocityNoiseStdDev values based on ADIS16448's Rate Noise Density with a sample  -->
+        <!-- time of 0.004 ms. -->
+        <angularVelocityNoiseStdDev>0.004 0.004 0.004
+        </angularVelocityNoiseStdDev>
+        
+        <rotorConfiguration>
+            <rotor>
+                <jointName>motor_3_joint</jointName>
+                <forceConstant>1.269e-05
+                </forceConstant>
+                <momentConstant>1.6754e-2
+                </momentConstant>
+                <direction>1
+                </direction>
+            </rotor>
+            <rotor>
+                <jointName>motor_4_joint</jointName>
+                <forceConstant>1.269e-05
+                </forceConstant>
+                <momentConstant>1.6754e-2
+                </momentConstant>
+                <direction>1
+                </direction>
+            </rotor>
+            <rotor>
+                <jointName>motor_1_joint</jointName>
+                <forceConstant>1.269e-05
+                </forceConstant>
+                <momentConstant>1.6754e-2
+                </momentConstant>
+                <direction>-1
+                </direction>
+            </rotor>
+            <rotor>
+                <jointName>motor_2_joint</jointName>
+                <forceConstant>1.269e-05
+                </forceConstant>
+                <momentConstant>1.6754e-2
+                </momentConstant>
+                <direction>-1
+                </direction>
+            </rotor>
+        </rotorConfiguration>
+    </plugin>
+    <!-- <plugin  filename="ignition-gazebo-odometry-publisher-system"  name="ignition::gazebo::systems::OdometryPublisher">
+        <dimensions>3
+        </dimensions>
+        <odom_frame>skyrover/odom
+        </odom_frame>
+        <robot_base_frame>skyrover/base_footprint
+        </robot_base_frame>
+    </plugin>
+    <plugin filename="ignition-gazebo-navsat-system"  name="ignition::gazebo::systems::NavSat">
+    </plugin>
+    
+    <plugin name="ignition::gazebo::systems::PosePublisher" filename="ignition-gazebo-pose-publisher-system">
+        <publish_link_pose>true
+        </publish_link_pose>
+        <publish_collision_pose>false
+        </publish_collision_pose>
+        <publish_visual_pose>false
+        </publish_visual_pose>
+        <publish_nested_model_pose>true
+        </publish_nested_model_pose>
+        <update_frequency>20
+        </update_frequency>
+    </plugin> -->
+
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+        <render_engine>ogre2</render_engine>
+    </plugin>    
+  </model>
+</sdf>

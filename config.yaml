@@ -1,0 +1,29 @@
+# set the topic names for each bridge
+
+# cmd_vel
+- ros_topic_name: "X4/cmd_vel"
+  gz_topic_name: "/cmd_vel"
+  ros_type_name: "geometry_msgs/msg/Twist"
+  gz_type_name: "gz.msgs.Twist"
+  direction: ROS_TO_GZ # BIDIRECTIONAL or GZ_TO_ROS
+  
+# depth_camera/image
+- ros_topic_name: "image"
+  gz_topic_name: "depth_camera/image"
+  ros_type_name: "sensor_msgs/msg/Image"
+  gz_type_name: "gz.msgs.Image"
+  direction: GZ_TO_ROS 
+  
+# IMU
+- ros_topic_name: "imu"
+  gz_topic_name: "imu"
+  ros_type_name: "sensor_msgs/msg/Imu"
+  gz_type_name: "gz.msgs.IMU"
+  direction: GZ_TO_ROS 
+  
+# GPS
+- ros_topic_name: "gps"
+  gz_topic_name: "gps"
+  ros_type_name: "sensor_msgs/msg/NavSatFix"
+  gz_type_name: "gz.msgs.NavSat"
+  direction: GZ_TO_ROS 

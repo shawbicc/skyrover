@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="skyrover">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="4.21304555804615E-07 -7.38535955051176E-08 -0.0117630398139419"
+        rpy="0 0 0" />
+      <mass
+        value="3.54877521198807" />
+      <inertia
+        ixx="0.0193201519638157"
+        ixy="-1.16895667289173E-05"
+        ixz="-5.15994799049111E-08"
+        iyy="0.00927940919201948"
+        iyz="-1.17537926245749E-09"
+        izz="0.0185899378776171" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://skyrover/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://skyrover/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="motor_1_link">
+    <inertial>
+      <origin
+        xyz="4.20601468299319E-06 1.75399636706541E-06 0.00935005220501053"
+        rpy="0 0 0" />
+      <mass
+        value="0.0148956717114944" />
+      <inertia
+        ixx="2.5153421572068E-05"
+        ixy="1.37142018530758E-09"
+        ixz="2.32995470027458E-10"
+        iyy="2.51483360974542E-05"
+        iyz="3.97524764919835E-10"
+        izz="5.00338734621883E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://skyrover/meshes/motor_1_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://skyrover/meshes/motor_1_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="motor_1_joint"
+    type="continuous">
+    <origin
+      xyz="0.18018 -0.059095 0.1415"
+      rpy="-1.5708 -0.88897 -3.1385" />
+    <parent
+      link="base_link" />
+    <child
+      link="motor_1_link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="motor_2_link">
+    <inertial>
+      <origin
+        xyz="5.01931554744992E-06 1.27620254902761E-06 0.00845750443814147"
+        rpy="0 0 0" />
+      <mass
+        value="0.0148958539503697" />
+      <inertia
+        ixx="2.51536615580827E-05"
+        ixy="1.79414074222319E-09"
+        ixz="2.46808912108438E-10"
+        iyy="2.51491167814478E-05"
+        iyz="3.90778460947722E-10"
+        izz="5.00348929678333E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://skyrover/meshes/motor_2_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://skyrover/meshes/motor_2_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="motor_2_joint"
+    type="continuous">
+    <origin
+      xyz="-0.18018 -0.059988 -0.1415"
+      rpy="-1.5708 -0.8877 3.1385" />
+    <parent
+      link="base_link" />
+    <child
+      link="motor_2_link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="motor_3_link">
+    <inertial>
+      <origin
+        xyz="-2.37577789635735E-07 3.35295483511189E-06 0.00845758957041928"
+        rpy="0 0 0" />
+      <mass
+        value="0.0148979943386865" />
+      <inertia
+        ixx="2.51515910198142E-05"
+        ixy="-1.61721819335708E-09"
+        ixz="-4.48791853922947E-10"
+        iyy="2.51502413237238E-05"
+        iyz="6.64407635270825E-12"
+        izz="5.0033888624907E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://skyrover/meshes/motor_3_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://skyrover/meshes/motor_3_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="motor_3_joint"
+    type="continuous">
+    <origin
+      xyz="-0.18018 -0.059988 0.1415"
+      rpy="-1.5708 -1.374 3.1385" />
+    <parent
+      link="base_link" />
+    <child
+      link="motor_3_link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="motor_4_link">
+    <inertial>
+      <origin
+        xyz="3.06610278316688E-06 5.95784726380166E-06 0.0093205212834111"
+        rpy="0 0 0" />
+      <mass
+        value="0.0148951109942406" />
+      <inertia
+        ixx="2.51593417614616E-05"
+        ixy="2.65772379275244E-10"
+        ixz="8.15973214693994E-11"
+        iyy="2.51477029658141E-05"
+        iyz="3.79733103902029E-10"
+        izz="5.00391070051592E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://skyrover/meshes/motor_4_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://skyrover/meshes/motor_4_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="motor_4_joint"
+    type="continuous">
+    <origin
+      xyz="0.18018 -0.059125 -0.1415"
+      rpy="-1.5708 -1.0289 -3.1385" />
+    <parent
+      link="base_link" />
+    <child
+      link="motor_4_link" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+</robot>
